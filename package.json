@@ -1,0 +1,16 @@
+{
+  "name": "tproject",
+  "version": "1.0.0",
+  "description": "this is a test project for learning purposes",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "ekram chowdhury",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
